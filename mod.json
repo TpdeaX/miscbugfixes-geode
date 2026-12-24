@@ -82,6 +82,11 @@
             "type": "bool",
             "default": true
         },
+        "negative-music-offset-fix": {
+            "name": "Fix music not restarting with negative Music Offset",
+            "type": "bool",
+            "default": true
+        },
         "other-title": {
             "name": "Other",
             "type": "title"
