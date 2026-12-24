@@ -77,6 +77,11 @@
             "type": "bool",
             "default": true
         },
+        "dash-trail-fix": {
+            "name": "Fix trail disappearing after Dash Orb",
+            "type": "bool",
+            "default": true
+        },
         "other-title": {
             "name": "Other",
             "type": "title"
