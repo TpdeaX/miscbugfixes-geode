@@ -92,6 +92,11 @@
             "type": "bool",
             "default": true
         },
+        "late-retry-popup-fix": {
+            "name": "Fix Retry popup showing up after restarting",
+            "type": "bool",
+            "default": true
+        },
         "other-title": {
             "name": "Other",
             "type": "title"
