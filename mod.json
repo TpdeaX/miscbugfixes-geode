@@ -147,6 +147,11 @@
         	"type": "bool",
         	"default": true
         },
+        "keyframe-regroup-fix": {
+        	"name": "Fix build helper breaking keyframe animations",
+        	"type": "bool",
+        	"default": true
+        },
         "other-title": {
             "name": "Other",
             "type": "title"
