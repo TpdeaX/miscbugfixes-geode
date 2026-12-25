@@ -167,6 +167,12 @@
         	"type": "bool",
         	"default": true
         },
+        "borderless-fix-gap-fix": {
+        	"name": "Fix the click-through column with Borderless Fix",
+        	"type": "bool",
+        	"default": true,
+        	"platforms": ["win"]
+        },
         "other-title": {
             "name": "Other",
             "type": "title"
