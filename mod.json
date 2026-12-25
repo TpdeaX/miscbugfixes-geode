@@ -162,6 +162,11 @@
         	"type": "bool",
         	"default": true
         },
+        "gravity-effect-direction-fix": {
+        	"name": "Point the gravity change streaks the right way",
+        	"type": "bool",
+        	"default": true
+        },
         "other-title": {
             "name": "Other",
             "type": "title"
