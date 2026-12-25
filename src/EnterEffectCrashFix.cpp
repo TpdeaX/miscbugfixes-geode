@@ -13,7 +13,7 @@ class $modify(GJBaseGameLayer) {
         int channel = object->m_enterChannel;
         if (channel < 0 || channel > 100) return;
 
-        auto& effects = enter ? m_enterEffectInstanceVectors : m_exitEffectInstanceVectors;
+        auto& effects = enter ? m_gameState.m_enterEffectInstanceVectors : m_gameState.m_exitEffectInstanceVectors;
         auto found = effects.find(channel);
         if (found == effects.end()) return;
 
@@ -23,7 +23,7 @@ class $modify(GJBaseGameLayer) {
             // same trigger and targets only reloads the values, which works fine
             if (other->m_uniqueID == object->m_uniqueID && instance.m_targetID == object->m_targetGroupID && instance.m_centerID == object->m_centerGroupID) return;
 
-            auto& channelTypes = enter ? m_enterChannelMap : m_exitChannelMap;
+            auto& channelTypes = enter ? m_gameState.m_enterChannelMap : m_gameState.m_exitChannelMap;
             int type = channelTypes[channel];
             this->stopCustomEnterEffect(object, enter);
             channelTypes[channel] = type; // stopping the last effect also turns the channel off
