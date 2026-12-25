@@ -142,6 +142,11 @@
         	"type": "bool",
         	"default": true
         },
+        "transition-input-fix": {
+        	"name": "Block input while screens are changing",
+        	"type": "bool",
+        	"default": true
+        },
         "other-title": {
             "name": "Other",
             "type": "title"
