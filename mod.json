@@ -127,6 +127,11 @@
             "type": "bool",
             "default": true
         },
+        "quick-back-softlock-fix": {
+        	"name": "Fix softlock when leaving right after pressing Play",
+        	"type": "bool",
+        	"default": true
+        },
         "other-title": {
             "name": "Other",
             "type": "title"
