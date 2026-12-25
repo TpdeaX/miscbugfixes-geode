@@ -157,6 +157,11 @@
         	"type": "bool",
         	"default": true
         },
+        "dash-animation-fix": {
+        	"name": "Keep the robot and spider dash pose",
+        	"type": "bool",
+        	"default": true
+        },
         "other-title": {
             "name": "Other",
             "type": "title"
