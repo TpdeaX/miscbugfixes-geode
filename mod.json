@@ -87,6 +87,11 @@
             "type": "bool",
             "default": true
         },
+        "slow-download-fix": {
+            "name": "Fix song and SFX downloads failing on slow internet",
+            "type": "bool",
+            "default": true
+        },
         "other-title": {
             "name": "Other",
             "type": "title"
