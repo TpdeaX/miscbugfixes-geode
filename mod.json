@@ -97,6 +97,11 @@
             "type": "bool",
             "default": true
         },
+        "vault-music-fix": {
+            "name": "Fix menu music playing in Vault of Secrets after The Challenge",
+            "type": "bool",
+            "default": true
+        },
         "other-title": {
             "name": "Other",
             "type": "title"
