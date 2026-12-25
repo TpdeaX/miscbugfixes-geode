@@ -102,6 +102,11 @@
             "type": "bool",
             "default": true
         },
+        "wave-checkpoint-trail-fix": {
+            "name": "Fix wave trail missing after respawning at a checkpoint",
+            "type": "bool",
+            "default": true
+        },
         "other-title": {
             "name": "Other",
             "type": "title"
