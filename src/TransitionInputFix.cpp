@@ -1,9 +1,7 @@
 #include <Geode/Geode.hpp>
 #include <Geode/modify/CCKeypadDispatcher.hpp>
 #include <Geode/modify/CCTouchDispatcher.hpp>
-#ifndef GEODE_IS_IOS
-#include <Geode/modify/CCKeyboardDispatcher.hpp>
-#endif
+#include <Geode/utils/Keyboard.hpp>
 #include "_Utils.hpp"
 
 using namespace geode::prelude;
@@ -34,18 +32,15 @@ class $modify(CCKeypadDispatcher) {
     }
 };
 
-#ifndef GEODE_IS_IOS
-class $modify(CCKeyboardDispatcher) {
-    $override bool dispatchKeyboardMSG(enumKeyCodes key, bool down, bool repeat, double time) {
+// the modify header of CCKeyboardDispatcher does not compile, so this uses Geode's input event
+$on_mod(Loaded) {
+    KeyboardInputEvent().listen([](KeyboardInputData& data) {
         // releases always go through so nothing stays held
-        if (down && changingScenes()) {
-            if (key == KEY_Escape) return true;
-            // in levels these are jump, which has to keep buffering through the fade
-            // 0x3f1 is the controller button the Play screens treat like Space
-            bool confirm = key == KEY_Enter || key == KEY_Space || static_cast<int>(key) == 0x3f1;
-            if (confirm && !GJBaseGameLayer::get()) return true;
-        }
-        return CCKeyboardDispatcher::dispatchKeyboardMSG(key, down, repeat, time);
-    }
-};
-#endif
+        if (data.action == KeyboardInputData::Action::Release || !changingScenes()) return ListenerResult::Propagate;
+        if (data.key == KEY_Escape) return ListenerResult::Stop;
+        // in levels these are jump, which has to keep buffering through the fade
+        // 0x3f1 is the controller button the Play screens treat like Space
+        bool confirm = data.key == KEY_Enter || data.key == KEY_Space || static_cast<int>(data.key) == 0x3f1;
+        return confirm && !GJBaseGameLayer::get() ? ListenerResult::Stop : ListenerResult::Propagate;
+    }).leak();
+}
