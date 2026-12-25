@@ -152,6 +152,11 @@
         	"type": "bool",
         	"default": true
         },
+        "dash-scale-fix": {
+        	"name": "Fix smaller cube icon after dashing",
+        	"type": "bool",
+        	"default": true
+        },
         "other-title": {
             "name": "Other",
             "type": "title"
