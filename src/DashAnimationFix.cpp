@@ -22,12 +22,12 @@ static bool replacesDashPose(CCAnimatedSprite* sprite, std::string_view animatio
 }
 
 class $modify(CCAnimatedSprite) {
-    $override void runAnimation(gd::string animation) {
+    $override void runAnimation(std::string animation) {
         if (!replacesDashPose(this, animation))
             CCAnimatedSprite::runAnimation(std::move(animation));
     }
 
-    $override void tweenToAnimation(gd::string animation, float duration) {
+    $override void tweenToAnimation(std::string animation, float duration) {
         if (!replacesDashPose(this, animation))
             CCAnimatedSprite::tweenToAnimation(std::move(animation), duration);
     }
