@@ -7,7 +7,7 @@ using namespace geode::prelude;
 STATIC_BOOL_SETTING(nextFreeGroupFix, next-free-group-fix);
 
 class $modify(LevelEditorLayer) {
-    $override int getNextFreeGroupID(gd::unordered_set<int> const& exclude) {
+    $override int getNextFreeGroupID(std::unordered_set<int> const& exclude) {
         if (!s_nextFreeGroupFix) return LevelEditorLayer::getNextFreeGroupID(exclude);
 
         auto used = exclude;
