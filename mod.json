@@ -173,6 +173,12 @@
         	"default": true,
         	"platforms": ["win"]
         },
+        "shader-first-frame-fix": {
+        	"name": "Fix the black frame on the first shader effect",
+        	"type": "bool",
+        	"default": true,
+        	"platforms": ["win"]
+        },
         "other-title": {
             "name": "Other",
             "type": "title"
