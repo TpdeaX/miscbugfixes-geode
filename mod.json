@@ -122,6 +122,11 @@
             "type": "bool",
             "default": true
         },
+        "practice-exit-music-fix": {
+            "name": "Fix missing music after leaving Practice before the level starts",
+            "type": "bool",
+            "default": true
+        },
         "other-title": {
             "name": "Other",
             "type": "title"
