@@ -112,6 +112,11 @@
             "type": "bool",
             "default": true
         },
+        "next-free-group-fix": {
+            "name": "Fix Next Free returning groups used by triggers",
+            "type": "bool",
+            "default": true
+        },
         "other-title": {
             "name": "Other",
             "type": "title"
