@@ -107,6 +107,11 @@
             "type": "bool",
             "default": true
         },
+        "enter-effect-crash-fix": {
+            "name": "Fix crash with Enter triggers sharing an Effect ID",
+            "type": "bool",
+            "default": true
+        },
         "other-title": {
             "name": "Other",
             "type": "title"
