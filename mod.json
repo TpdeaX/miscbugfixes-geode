@@ -127,6 +127,11 @@
             "type": "bool",
             "default": true
         },
+        "trail-texture-wrap-fix": {
+            "name": "Fix Trail 6 getting distorted over time (mobile)",
+            "type": "bool",
+            "default": true
+        },
         "other-title": {
             "name": "Other",
             "type": "title"
