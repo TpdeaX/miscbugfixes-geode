@@ -132,6 +132,11 @@
         	"type": "bool",
         	"default": true
         },
+        "challenge-spam-fix": {
+        	"name": "Fix crash from clicking The Challenge more than once",
+        	"type": "bool",
+        	"default": true
+        },
         "other-title": {
             "name": "Other",
             "type": "title"
