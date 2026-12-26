@@ -173,11 +173,6 @@
         	"default": true,
         	"platforms": ["win"]
         },
-        "shader-fade-in-fix": {
-        	"name": "Fix the black screen on the first shader effect with level enter mods",
-        	"type": "bool",
-        	"default": true
-        },
         "other-title": {
             "name": "Other",
             "type": "title"
